@@ -1,2 +1,3 @@
-# modern-web-app-krxv
-Automated issue comment bot repository
+# Modern Web App Krxv
+
+Automated issue comment bot repository.
